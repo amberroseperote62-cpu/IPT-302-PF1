@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('loans', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('debtor_id')->constrained()->cascadeOnDelete();
+            $table->string('type');
+            $table->string('terms');
+            $table->decimal('principal', 12, 2);
             $table->timestamps();
         });
     }

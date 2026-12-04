@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('debtors', function (Blueprint $table) {
             $table->id();
+            $table->string('name');
+            $table->string('address')->nullable();
+            $table->string('phone')->nullable();
+            $table->decimal('credit_limit', 12, 2)->default(0);
             $table->timestamps();
         });
     }
