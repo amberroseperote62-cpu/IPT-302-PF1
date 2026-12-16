@@ -13,6 +13,7 @@
             <div class="navbar-nav">
                 <a class="nav-link" href="{{ route('debtor.index') }}">Debtors</a>
                 <a class="nav-link" href="{{ route('loans.index') }}">Loans</a>
+                <a class="nav-link" href="{{ route('reports.daily-collection') }}">Daily Collection</a>
             </div>
         </div>
     </nav>
